@@ -23,6 +23,35 @@
 
     document.write("The value of a-- is: " + (a--) + "<br>");
     document.write("Now the value of a is: " + a + "<br>");
+
+
+
+    // question 2
+
+    var a = 2, b = 1;
+var result = --a - --b + ++b + b--;
+
+document.write("<br><br>a is " + a);
+document.write("<br>b is " + b);
+
+
+var userName = prompt("Enter your name:");
+  alert("Hello " + userName + "! Welcome to our website.");
+
+
+  var num = prompt("Enter a number for multiplication table:", "5");
+
+  // If user clicks OK without entering a number
+  if (num === "" || num === null) {
+    num = 5;
+  }
+
+   document.write("<h2>Multiplication Table of " + num + "</h2>");
+
+  for (var i = 1; i <= 10; i++) {
+    document.write(num + " x " + i + " = " + (num * i) + "<br>");
+  }
+
 </script>
 
 
